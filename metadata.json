@@ -1,0 +1,7 @@
+{
+  "name": "JavaMaster iOS",
+  "description": "A comprehensive study companion for Senior Java Engineer interviews with 6-month plan tracking and AI tutoring.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
